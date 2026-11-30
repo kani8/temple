@@ -1,0 +1,49 @@
+{
+  "summary": "Legs B day, so dinner leans on extra wild rice for carbs. Swapped the usual turkey-breast breakfast for eggs + turkey + oats for variety, and lunch uses a chicken pizza plus extra grilled chicken breast instead of the shrimp (too much fiber) to keep daily fiber in range. No wellness-bar protein smoothie on today's menu, so pre-workout uses an Evolve shake instead.",
+  "meals": [
+    {
+      "name": "Uber Breakfast",
+      "note": "Eggs + turkey for protein, oats + bread + fruit for carbs; swapped out from the turkey-and-bread breakfast used the last few days.",
+      "items": [
+        {"name": "Hard Boiled Cage Free Egg", "servings": 2},
+        {"name": "Fat-free Greek Yogurt", "servings": 1},
+        {"name": "Oven Roasted Turkey Breast", "servings": 1},
+        {"name": "MWGCI Rolled Oats", "servings": 1},
+        {"name": "Panorama Multi-grain Sesame Seed Bread", "servings": 1},
+        {"name": "Banana", "servings": 1},
+        {"name": "Blueberries", "servings": 1}
+      ]
+    },
+    {
+      "name": "Uber HQ Lunch",
+      "note": "Chicken pizza plus extra grilled chicken breast for protein, rice/beans/broccoli on the side; skipped the shrimp today since its fiber would blow the daily budget.",
+      "items": [
+        {"name": "Pizza Roasted Chicken, Roasted Sweet Pepper, Cherry Tomato, Greek Olives", "servings": 1},
+        {"name": "Herb Marinated Chicken Breast", "servings": 2},
+        {"name": "Garlic Roasted Broccoli", "servings": 1},
+        {"name": "Black Beans", "servings": 1},
+        {"name": "Wild Rice", "servings": 3}
+      ]
+    },
+    {
+      "name": "Uber Pre-workout",
+      "note": "Low-fat carbs plus protein 60-90 min before lifting; no wellness protein smoothie listed today, so Evolve shake instead.",
+      "items": [
+        {"name": "Evolve protein shake, creamy vanilla", "servings": 1},
+        {"name": "Bageletto Plain Bagel", "servings": 0.5},
+        {"name": "Banana", "servings": 1}
+      ]
+    },
+    {
+      "name": "Uber Post-workout / Dinner",
+      "note": "Leg day, so extra wild rice for carbs alongside the chicken stew and extra chicken breast.",
+      "items": [
+        {"name": "Chicken Stew", "servings": 1},
+        {"name": "Herb Marinated Chicken Breast", "servings": 1},
+        {"name": "Wild Rice", "servings": 6},
+        {"name": "Garlic Roasted Broccoli", "servings": 1},
+        {"name": "Black Beans", "servings": 1}
+      ]
+    }
+  ]
+}
