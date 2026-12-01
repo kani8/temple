@@ -1,0 +1,47 @@
+{
+  "summary": "Push C day. No wellness-bar cottage cheese protein smoothie on today's menu, so pre-workout uses an Evolve shake instead. Lunch swaps in Achiote Miso Grilled Chicken for variety from the recent chicken-pizza streak, and dinner brings in roasted ling cod for a fish-forward post-workout plate.",
+  "meals": [
+    {
+      "name": "Uber Breakfast",
+      "note": "Turkey and eggs for protein, oats and sourdough for carbs, orange and blueberries for fiber; swapped multigrain bread and banana for sourdough and orange for variety from recent days.",
+      "items": [
+        {"name": "Turkey Breast", "servings": 1},
+        {"name": "Hard Boiled Cage Free Egg", "servings": 2},
+        {"name": "MWGCI Rolled Oats", "servings": 1},
+        {"name": "Panorama Sourdough Bread", "servings": 1},
+        {"name": "Blueberries", "servings": 1},
+        {"name": "Orange", "servings": 1}
+      ]
+    },
+    {
+      "name": "Uber HQ Lunch",
+      "note": "Achiote miso grilled chicken as the main for variety from the recent chicken-pizza runs, with a little extra chicken breast, rice, beans and broccoli to round out protein, carbs and fiber.",
+      "items": [
+        {"name": "Achiote Miso Grilled Chicken", "servings": 1},
+        {"name": "Herb Marinated Chicken Breast", "servings": 0.5},
+        {"name": "Black Beans", "servings": 1},
+        {"name": "Garlic Roasted Broccoli", "servings": 1},
+        {"name": "Wild Rice", "servings": 2}
+      ]
+    },
+    {
+      "name": "Uber Pre-workout",
+      "note": "No wellness-bar protein smoothie listed today, so Evolve shake plus a half bagel and banana for low-fat carbs and protein before lifting.",
+      "items": [
+        {"name": "Evolve protein shake, creamy vanilla", "servings": 1},
+        {"name": "Bageletto Plain Bagel", "servings": 0.5},
+        {"name": "Banana", "servings": 1}
+      ]
+    },
+    {
+      "name": "Uber Post-workout / Dinner",
+      "note": "Roasted ling cod for fish-forward protein variety, with extra rice, broccoli and avocado to hit post-workout carb and fat targets.",
+      "items": [
+        {"name": "Roasted Ling Cod", "servings": 1.5},
+        {"name": "Wild Rice", "servings": 3},
+        {"name": "Garlic Roasted Broccoli", "servings": 1},
+        {"name": "Avocado", "servings": 1}
+      ]
+    }
+  ]
+}
