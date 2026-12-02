@@ -1,0 +1,46 @@
+{
+  "summary": "Push A day. No wellness-bar cottage cheese protein smoothie on today's menu, so pre-workout uses an Evolve shake instead. Lunch centers on smoky paprika roasted chicken for variety from the recent chicken-pizza/shawarma streak, and dinner swaps in soy-garlic beef brisket plus a bit of turkey breast for protein diversity after two straight chicken-heavy days.",
+  "meals": [
+    {
+      "name": "Uber Breakfast",
+      "note": "Turkey and eggs for protein, oats and an English muffin for carbs, banana and raspberries for fruit/fiber.",
+      "items": [
+        {"name": "Oven Roasted Turkey Breast", "servings": 1},
+        {"name": "Hard Boiled Cage Free Egg", "servings": 2},
+        {"name": "MWGCI Rolled Oats", "servings": 1},
+        {"name": "Panorama English Muffin", "servings": 1},
+        {"name": "Banana", "servings": 1},
+        {"name": "Raspberries", "servings": 1}
+      ]
+    },
+    {
+      "name": "Uber HQ Lunch",
+      "note": "Smoky paprika roasted chicken as the main, plus a little extra grilled chicken breast, wild rice and broccoli for variety from the recent chicken-pizza runs.",
+      "items": [
+        {"name": "Smoky Paprika Roasted Chicken", "servings": 1},
+        {"name": "Herb Marinated Chicken Breast", "servings": 0.5},
+        {"name": "Wild Rice", "servings": 4},
+        {"name": "Garlic Roasted Broccoli", "servings": 1}
+      ]
+    },
+    {
+      "name": "Uber Pre-workout",
+      "note": "No wellness-bar protein smoothie listed today, so Evolve shake plus a half bagel and banana for low-fat carbs and protein before lifting.",
+      "items": [
+        {"name": "Evolve protein shake, creamy vanilla", "servings": 1},
+        {"name": "Bageletto Plain Bagel", "servings": 0.5},
+        {"name": "Banana", "servings": 1}
+      ]
+    },
+    {
+      "name": "Uber Post-workout / Dinner",
+      "note": "Soy-garlic beef brisket for protein variety after two chicken-heavy days, with wild rice and broccoli, plus a side of turkey breast to round out the protein target.",
+      "items": [
+        {"name": "Slow Cooked Soy Garlic Brisket", "servings": 1},
+        {"name": "Turkey Breast", "servings": 1},
+        {"name": "Wild Rice", "servings": 2},
+        {"name": "Garlic Roasted Broccoli", "servings": 1}
+      ]
+    }
+  ]
+}
