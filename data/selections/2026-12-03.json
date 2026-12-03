@@ -1,0 +1,46 @@
+{
+  "summary": "Pull A day. No wellness-bar protein smoothie listed today (the @Wellness smoothies here are fruit-forward, not the cottage-cheese protein kind), so pre-workout uses an Evolve shake. Lunch centers on lean grilled chicken breast with pasta and beans for variety from the recent pizza/shawarma mains, and dinner brings in Santa Maria chicken thigh plus a little turkey breast for extra protein.",
+  "meals": [
+    {
+      "name": "Uber Breakfast",
+      "note": "Turkey and eggs for protein, oats and rye toast for carbs, a nectarine for fruit/fiber.",
+      "items": [
+        {"name": "Oven Roasted Turkey Breast", "servings": 1},
+        {"name": "Hard Boiled Cage Free Egg", "servings": 2},
+        {"name": "MWGCI Rolled Oats", "servings": 1},
+        {"name": "Panorama Rye Bread", "servings": 1},
+        {"name": "Nectarine", "servings": 1}
+      ]
+    },
+    {
+      "name": "Uber HQ Lunch",
+      "note": "Lean grilled chicken breast (extra servings) as the main for variety from the recent chicken-pizza/shawarma streak, with whole grain pasta, black beans and broccoli for carbs and fiber.",
+      "items": [
+        {"name": "Herb Marinated Chicken Breast", "servings": 3},
+        {"name": "Whole Grain Pasta", "servings": 1},
+        {"name": "Orzo Pasta", "servings": 2},
+        {"name": "Black Beans", "servings": 1},
+        {"name": "Garlic Roasted Broccoli", "servings": 2}
+      ]
+    },
+    {
+      "name": "Uber Pre-workout",
+      "note": "No wellness-bar protein smoothie listed today, so Evolve shake plus a half bagel and banana for low-fat carbs and protein before lifting.",
+      "items": [
+        {"name": "Evolve protein shake, creamy vanilla", "servings": 1},
+        {"name": "Bageletto Plain Bagel", "servings": 0.5},
+        {"name": "Banana", "servings": 1}
+      ]
+    },
+    {
+      "name": "Uber Post-workout / Dinner",
+      "note": "Santa Maria rubbed chicken thigh with pistachio salad as the main, plus extra turkey breast and quinoa and black beans to round out protein and carbs.",
+      "items": [
+        {"name": "Santa Maria Rubbed Chicken Thigh, Castelfranco Pistachio Salad", "servings": 1},
+        {"name": "Turkey Breast", "servings": 1},
+        {"name": "Quinoa", "servings": 6},
+        {"name": "Black Beans", "servings": 1}
+      ]
+    }
+  ]
+}
