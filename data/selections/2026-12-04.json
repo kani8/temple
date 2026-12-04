@@ -1,0 +1,44 @@
+{
+  "summary": "Legs A day, so dinner leans on extra pasta for carbs. No wellness-bar cottage cheese protein smoothie on today's menu (only fruit-forward smoothies), so pre-workout uses an Evolve shake. Lunch centers on Chicken Grillades for variety from the recent chicken-breast streak, and dinner pairs turkey breast with chicken farro soup, pasta, and pecans for a protein- and carb-forward finish after legs.",
+  "meals": [
+    {
+      "name": "Uber Breakfast",
+      "note": "Turkey and eggs for protein, oats and bread for carbs.",
+      "items": [
+        {"name": "Turkey Breast", "servings": 1},
+        {"name": "Hard Boiled Cage Free Egg", "servings": 2},
+        {"name": "MWGCI Rolled Oats", "servings": 2},
+        {"name": "Panorama Multi-grain Sesame Seed Bread", "servings": 1}
+      ]
+    },
+    {
+      "name": "Uber HQ Lunch",
+      "note": "Chicken Grillades as the main, extra chicken breast and rice/broccoli to round out protein and carbs.",
+      "items": [
+        {"name": "Chicken Grillades", "servings": 1},
+        {"name": "Herb Marinated Chicken Breast", "servings": 1},
+        {"name": "Wild Rice", "servings": 1},
+        {"name": "Garlic Roasted Broccoli", "servings": 1}
+      ]
+    },
+    {
+      "name": "Uber Pre-workout",
+      "note": "Evolve shake plus half a bagel and a banana, low fat before lifting.",
+      "items": [
+        {"name": "Evolve protein shake, creamy vanilla", "servings": 1},
+        {"name": "Bageletto Plain Bagel", "servings": 0.5},
+        {"name": "Banana", "servings": 1}
+      ]
+    },
+    {
+      "name": "Uber Post-workout / Dinner",
+      "note": "Turkey and chicken soup for protein, double pasta for leg-day carbs, pecans for fat.",
+      "items": [
+        {"name": "Turkey Breast", "servings": 1},
+        {"name": "Braised Chicken Mushroom Farro Soup", "servings": 1},
+        {"name": "Whole Grain Pasta", "servings": 2},
+        {"name": "Pecans", "servings": 1, "station": "@L6 Salad Bar"}
+      ]
+    }
+  ]
+}
