@@ -1,0 +1,46 @@
+{
+  "summary": "Legs B day, so lunch and dinner lean into extra carbs. No cottage-cheese protein smoothie today, but the Wellness bar's Mint Chocolate Yogurt Smoothie is protein-forward (17g) so it fills that pre-workout slot instead of an Evolve shake. Lunch brings in chile-roasted Pollo Asado for variety after a recent chicken-breast/thigh streak, and dinner uses Korean-style spicy chicken plus pasta for a big post-leg-day refuel.",
+  "meals": [
+    {
+      "name": "Uber Breakfast",
+      "note": "Turkey and egg for protein, oats and sourdough for carbs, raspberries and almond butter to round out fiber and healthy fat.",
+      "items": [
+        {"name": "Turkey Breast", "servings": 1},
+        {"name": "Hard Boiled Cage Free Egg", "servings": 1},
+        {"name": "MWGCI Rolled Oats", "servings": 1},
+        {"name": "Panorama Sourdough Bread", "servings": 1},
+        {"name": "Raspberries", "servings": 1},
+        {"name": "Almond Butter", "servings": 1}
+      ]
+    },
+    {
+      "name": "Uber HQ Lunch",
+      "note": "Chile-roasted chicken for variety, extra chicken breast plus rice/beans/quinoa for a carb-forward bowl on a leg day.",
+      "items": [
+        {"name": "Pollo Asado En Chile Colorado", "servings": 1},
+        {"name": "Herb Marinated Chicken Breast", "servings": 1},
+        {"name": "Wild Rice", "servings": 2},
+        {"name": "Black Beans", "servings": 2},
+        {"name": "Quinoa", "servings": 1}
+      ]
+    },
+    {
+      "name": "Uber Pre-workout",
+      "note": "Wellness bar's protein smoothie plus banana and dates for easy-digesting pre-lift carbs, kept low-fat.",
+      "items": [
+        {"name": "Mint Chocolate Yogurt Smoothie", "servings": 1},
+        {"name": "Banana", "servings": 1},
+        {"name": "Dates", "station": "@L6 Salad Bar", "servings": 1}
+      ]
+    },
+    {
+      "name": "Uber Post-workout / Dinner",
+      "note": "Korean-style spicy chicken as the main, turkey for extra protein, whole grain pasta for a big post-leg-day carb refill.",
+      "items": [
+        {"name": "Marys Free Range Korean Style Spicy Chicken", "servings": 1},
+        {"name": "Turkey Breast", "servings": 1},
+        {"name": "Whole Grain Pasta", "servings": 1}
+      ]
+    }
+  ]
+}
