@@ -1,0 +1,46 @@
+{
+  "summary": "Push C day. No cottage-cheese protein smoothie today, but the Wellness bar's Mint Chocolate Yogurt Smoothie (17g protein) fills that role pre-workout. Lunch brings in Shoyu Chicken for variety after the recent Pollo Asado/Korean-chicken streak, and dinner uses the Chicken Skillet plus extra turkey and pasta/pita for a solid push-day refuel.",
+  "meals": [
+    {
+      "name": "Uber Breakfast",
+      "note": "Turkey and eggs for lean protein, oats and multigrain bread for carbs, blueberries for fiber.",
+      "items": [
+        {"name": "Hard Boiled Cage Free Egg", "servings": 2},
+        {"name": "Turkey Breast", "servings": 1},
+        {"name": "MWGCI Rolled Oats", "servings": 1},
+        {"name": "Panorama Multi-grain Sesame Seed Bread", "servings": 1},
+        {"name": "Blueberries", "servings": 1}
+      ]
+    },
+    {
+      "name": "Uber HQ Lunch",
+      "note": "Shoyu chicken as the main for variety from recent lunches, with rice, black beans and broccoli for carbs and fiber.",
+      "items": [
+        {"name": "Mary's Free Range Shoyu Chicken", "servings": 1},
+        {"name": "Wild Rice", "servings": 3},
+        {"name": "Black Beans", "servings": 2},
+        {"name": "Garlic Roasted Broccoli", "servings": 2}
+      ]
+    },
+    {
+      "name": "Uber Pre-workout",
+      "note": "Wellness bar's protein smoothie plus banana, Greek yogurt and blackberries for easy-digesting, low-fat carbs and protein before lifting.",
+      "items": [
+        {"name": "Mint Chocolate Yogurt Smoothie", "servings": 1},
+        {"name": "Banana", "servings": 1},
+        {"name": "Fat-free Greek Yogurt", "servings": 1},
+        {"name": "Blackberries", "servings": 1}
+      ]
+    },
+    {
+      "name": "Uber Post-workout / Dinner",
+      "note": "Chicken Skillet as the main, extra turkey breast for protein, pasta and pita for a push-day carb refill.",
+      "items": [
+        {"name": "Chicken Skillet", "servings": 1},
+        {"name": "Turkey Breast", "servings": 1.5},
+        {"name": "Whole Grain Pasta", "servings": 1.5},
+        {"name": "Whole-wheat Pita", "servings": 1}
+      ]
+    }
+  ]
+}
