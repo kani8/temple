@@ -1,0 +1,44 @@
+{
+  "summary": "Push A day. No wellness-bar cottage cheese protein smoothie today (only fruit/dessert smoothies), so pre-workout uses an Evolve shake instead. Lunch brings in Mary's Free Range Chicken Bowl for variety after the recent Shoyu/Pollo Asado/Korean-chicken streak, and dinner centers on Ras El Hanout Braised Beef Cheek with turkey, pasta and pita for a push-day refuel.",
+  "meals": [
+    {
+      "name": "Uber Breakfast",
+      "note": "Turkey and egg for protein, oats and multigrain bread for carbs, blueberries for fiber.",
+      "items": [
+        {"name": "Turkey Breast", "servings": 1},
+        {"name": "Hard Boiled Cage Free Egg", "servings": 1},
+        {"name": "MWGCI Rolled Oats", "servings": 1},
+        {"name": "Panorama Multi-grain Sesame Seed Bread", "servings": 1.5},
+        {"name": "Blueberries", "servings": 1}
+      ]
+    },
+    {
+      "name": "Uber HQ Lunch",
+      "note": "Mary's chicken-and-rice bowl as the main for variety, extra black beans and roasted broccoli to round out carbs and fiber.",
+      "items": [
+        {"name": "Mary's Free Range Chicken Bowl", "servings": 1},
+        {"name": "Black Beans", "servings": 2},
+        {"name": "Garlic Roasted Broccoli", "servings": 1}
+      ]
+    },
+    {
+      "name": "Uber Pre-workout",
+      "note": "No protein smoothie on the menu today, so an Evolve shake plus banana and dates for easy-digesting, low-fat carbs before lifting.",
+      "items": [
+        {"name": "Evolve protein shake, creamy vanilla", "servings": 1},
+        {"name": "Banana", "servings": 1},
+        {"name": "Dates", "station": "@L6 Salad Bar", "servings": 1}
+      ]
+    },
+    {
+      "name": "Uber Post-workout / Dinner",
+      "note": "Braised beef cheek as the main for variety, extra turkey for protein, pasta and pita for a push-day carb refill.",
+      "items": [
+        {"name": "Ras El Hanout Braised Beef Cheek", "servings": 1},
+        {"name": "Turkey Breast", "servings": 1},
+        {"name": "Whole Grain Pasta", "servings": 1},
+        {"name": "Whole-wheat Pita", "servings": 0.5}
+      ]
+    }
+  ]
+}
