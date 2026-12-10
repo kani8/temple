@@ -1,0 +1,46 @@
+{
+  "summary": "Pull A day. No cottage-cheese protein smoothie today, so the Wellness bar's Mint Chocolate Yogurt Smoothie (17g protein) fills that role pre-workout. Lunch swaps in spicy shrimp for variety after a recent chicken-heavy stretch, and dinner brings in Mary's Soy Lemongrass Chicken (new dish) plus turkey and lentils for a big pull-day protein refuel.",
+  "meals": [
+    {
+      "name": "Uber Breakfast",
+      "note": "Turkey and egg for lean protein, oats and multigrain bread for carbs, blueberries and almond butter to round out fiber and healthy fat.",
+      "items": [
+        {"name": "Turkey Breast", "servings": 1},
+        {"name": "Hard Boiled Cage Free Egg", "servings": 1},
+        {"name": "MWGCI Rolled Oats", "servings": 1},
+        {"name": "Panorama Multi-grain Sesame Seed Bread", "servings": 1},
+        {"name": "Blueberries", "servings": 1},
+        {"name": "Almond Butter", "servings": 1}
+      ]
+    },
+    {
+      "name": "Uber HQ Lunch",
+      "note": "Spicy shrimp as the main for fish variety, extra chicken breast for protein, black beans and wild rice for carbs.",
+      "items": [
+        {"name": "Camarones a La Diabla-spicy Shrimp", "servings": 1},
+        {"name": "Herb Marinated Chicken Breast", "servings": 2},
+        {"name": "Black Beans", "servings": 1.5},
+        {"name": "Wild Rice", "servings": 1.5}
+      ]
+    },
+    {
+      "name": "Uber Pre-workout",
+      "note": "Wellness bar's protein smoothie plus banana, Greek yogurt and raspberries for easy-digesting, low-fat carbs and protein before lifting.",
+      "items": [
+        {"name": "Mint Chocolate Yogurt Smoothie", "servings": 1},
+        {"name": "Banana", "servings": 1},
+        {"name": "Fat-free Greek Yogurt", "servings": 1},
+        {"name": "Raspberries", "servings": 1}
+      ]
+    },
+    {
+      "name": "Uber Post-workout / Dinner",
+      "note": "Soy lemongrass chicken as the main for variety, extra turkey for protein, lentils for fiber and a pull-day carb/protein refill.",
+      "items": [
+        {"name": "Mary's Free Range Soy Lemongrass Chicken, Roasted Peanuts", "servings": 1},
+        {"name": "Turkey Breast", "servings": 1},
+        {"name": "Lentils", "servings": 1}
+      ]
+    }
+  ]
+}
