@@ -1,0 +1,47 @@
+{
+  "summary": "Legs A day, so extra carbs at lunch (wild rice) and dinner (pasta + pita). Hot bar is thin today (no Mary's/Shoyu/Pollo Asado chicken), so lunch centers on the Deep Ellum seared chicken thigh and dinner builds a chicken-breast-and-turkey plate from the salad bar for variety.",
+  "meals": [
+    {
+      "name": "Uber Breakfast",
+      "note": "Turkey and eggs for lean protein, oats and multigrain bread for carbs, blueberries for fiber.",
+      "items": [
+        {"name": "Turkey Breast", "servings": 1},
+        {"name": "Hard Boiled Cage Free Egg", "servings": 2},
+        {"name": "MWGCI Rolled Oats", "servings": 1},
+        {"name": "Panorama Multi-grain Sesame Seed Bread", "servings": 1.5},
+        {"name": "Blueberries", "servings": 1}
+      ]
+    },
+    {
+      "name": "Uber HQ Lunch",
+      "note": "Seared chicken thigh plate as the main since hot-bar chicken is limited today, with wild rice and black beans and broccoli for leg-day carbs and fiber.",
+      "items": [
+        {"name": "Seared Chicken Thigh, Fingerling Potato, Chili Yogurt Vinaigrette", "servings": 1},
+        {"name": "Wild Rice", "servings": 4},
+        {"name": "Black Beans", "servings": 2},
+        {"name": "Garlic Roasted Broccoli", "servings": 1}
+      ]
+    },
+    {
+      "name": "Uber Pre-workout",
+      "note": "Wellness bar's protein smoothie plus banana, Greek yogurt and blackberries for easy-digesting, low-fat carbs and protein before lifting.",
+      "items": [
+        {"name": "Mint Chocolate Yogurt Smoothie", "servings": 1},
+        {"name": "Banana", "servings": 1},
+        {"name": "Fat-free Greek Yogurt", "servings": 1},
+        {"name": "Blackberries", "servings": 1}
+      ]
+    },
+    {
+      "name": "Uber Post-workout / Dinner",
+      "note": "Extra herb-marinated chicken breast from the salad bar as the lean main, turkey for added protein, pasta and pita plus almonds for a leg-day carb and fat refuel.",
+      "items": [
+        {"name": "Herb Marinated Chicken Breast", "servings": 2},
+        {"name": "Turkey Breast", "servings": 0.5},
+        {"name": "Whole Grain Pasta", "servings": 1.5},
+        {"name": "Whole-wheat Pita", "servings": 1},
+        {"name": "Almonds", "station": "@L6 Salad Bar", "servings": 1}
+      ]
+    }
+  ]
+}
