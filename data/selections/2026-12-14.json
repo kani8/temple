@@ -1,0 +1,45 @@
+{
+  "summary": "Legs B day. No cottage-cheese/protein-forward smoothie at Wellness today (just fruit/dessert smoothies), so pre-workout uses an Evolve shake plus banana, Greek yogurt and dates. Lunch brings in Coriander Crusted Ling Cod for fish variety after a recent chicken-heavy stretch, with extra wild rice and sweet potato for leg-day carbs, and dinner centers on Mary's Caramelized Ginger Chicken with turkey and pasta for a protein- and carb-forward refuel.",
+  "meals": [
+    {
+      "name": "Uber Breakfast",
+      "note": "Turkey and eggs for lean protein, oats and multigrain bread for carbs, grapes for a touch of fiber-light fruit.",
+      "items": [
+        {"name": "Turkey Breast", "servings": 1},
+        {"name": "Hard Boiled Cage Free Egg", "servings": 2},
+        {"name": "MWGCI Rolled Oats", "servings": 1},
+        {"name": "Panorama Multi-grain Sesame Seed Bread", "servings": 1.5},
+        {"name": "Grapes", "servings": 1}
+      ]
+    },
+    {
+      "name": "Uber HQ Lunch",
+      "note": "Ling cod as the main for fish variety, extra wild rice and sweet potato for leg-day carbs, broccoli for fiber.",
+      "items": [
+        {"name": "Coriander Crusted Ling Cod", "servings": 1},
+        {"name": "Wild Rice", "servings": 5},
+        {"name": "Garlic Roasted Broccoli", "servings": 1},
+        {"name": "Sweet Potato", "servings": 2}
+      ]
+    },
+    {
+      "name": "Uber Pre-workout",
+      "note": "No protein smoothie on the menu today, so an Evolve shake plus banana, Greek yogurt and dates for easy-digesting, low-fat carbs and protein before lifting.",
+      "items": [
+        {"name": "Evolve protein shake, creamy vanilla", "servings": 1},
+        {"name": "Banana", "servings": 1},
+        {"name": "Fat-free Greek Yogurt", "servings": 1},
+        {"name": "Dates", "station": "@L6 Salad Bar", "servings": 1}
+      ]
+    },
+    {
+      "name": "Uber Post-workout / Dinner",
+      "note": "Mary's caramelized ginger chicken as the main for variety, extra turkey for protein, pasta for a leg-day carb refill.",
+      "items": [
+        {"name": "Mary's Free Range Caramelized Ginger Chicken, Creamy Cashew Nuoc Cham Sauce", "servings": 1},
+        {"name": "Turkey Breast", "servings": 1},
+        {"name": "Whole Grain Pasta", "servings": 0.5}
+      ]
+    }
+  ]
+}
