@@ -1,0 +1,45 @@
+{
+  "summary": "Push C day. No protein-dense smoothie at Wellness today (just fruit/dessert smoothies with 1-9g protein), so pre-workout falls back to an Evolve shake with banana, cereal, and yogurt. Lunch brings in Grilled Chicken Inasal for variety after a chicken-thigh-heavy stretch, and dinner introduces Mary's Free Range Stir Fried Chicken (new dish) with turkey and pasta for a carb-forward refuel.",
+  "meals": [
+    {
+      "name": "Uber Breakfast",
+      "note": "Turkey and egg for lean protein, oats and extra multigrain bread for carbs, blueberries for fiber-light fruit.",
+      "items": [
+        {"name": "Turkey Breast", "servings": 1},
+        {"name": "Hard Boiled Cage Free Egg", "servings": 1},
+        {"name": "MWGCI Rolled Oats", "servings": 1},
+        {"name": "Panorama Multi-grain Sesame Seed Bread", "servings": 1.5},
+        {"name": "Blueberries", "servings": 1}
+      ]
+    },
+    {
+      "name": "Uber HQ Lunch",
+      "note": "Grilled Chicken Inasal as the main for variety, extra wild rice and sweet potato for carbs, broccoli for fiber.",
+      "items": [
+        {"name": "Grilled Chicken Inasal", "servings": 1},
+        {"name": "Wild Rice", "servings": 3},
+        {"name": "Sweet Potato", "servings": 2},
+        {"name": "Garlic Roasted Broccoli", "servings": 1}
+      ]
+    },
+    {
+      "name": "Uber Pre-workout",
+      "note": "No protein smoothie on the menu today, so an Evolve shake plus banana, cereal, and Greek yogurt for easy-digesting, low-fat carbs and protein before lifting.",
+      "items": [
+        {"name": "Evolve protein shake, double chocolate", "servings": 1},
+        {"name": "Banana", "servings": 1},
+        {"name": "Honey Nut Cheerios", "servings": 1},
+        {"name": "Fat-free Greek Yogurt", "servings": 1}
+      ]
+    },
+    {
+      "name": "Uber Post-workout / Dinner",
+      "note": "Mary's stir fried chicken (new dish) as the main for variety, extra turkey for protein, pasta for a carb-forward refuel.",
+      "items": [
+        {"name": "Mary's Free Range Stir Fried Chicken", "servings": 1},
+        {"name": "Turkey Breast", "servings": 1},
+        {"name": "Whole Grain Pasta", "servings": 1}
+      ]
+    }
+  ]
+}
