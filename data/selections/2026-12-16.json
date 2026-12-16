@@ -1,0 +1,46 @@
+{
+  "summary": "Push A day. No 'Berry Cottage Cheese Protein Smoothie' at Wellness today, so pre-workout uses the Peach Pineapple Smoothie instead (the only Wellness drink actually made with protein powder) rather than falling back to Evolve. Lunch centers on Chicken Tamales with extra grilled chicken breast, rice, and sweet potato; dinner brings in roasted chicken pizza plus turkey, pasta, and broccoli for a protein-forward refuel after the lift.",
+  "meals": [
+    {
+      "name": "Uber Breakfast",
+      "note": "Turkey and two eggs for lean protein, oats and multigrain bread for carbs, blueberries for a light fruit/fiber boost.",
+      "items": [
+        {"name": "Turkey Breast", "servings": 1},
+        {"name": "Hard Boiled Cage Free Egg", "servings": 2},
+        {"name": "MWGCI Rolled Oats", "servings": 1.5},
+        {"name": "Panorama Multi-grain Sesame Seed Bread", "servings": 1},
+        {"name": "Blueberries", "servings": 1}
+      ]
+    },
+    {
+      "name": "Uber HQ Lunch",
+      "note": "Chicken Tamales as the main with an extra scoop of grilled chicken breast, wild rice and sweet potato for carbs.",
+      "items": [
+        {"name": "Chicken Tamales", "servings": 1},
+        {"name": "Herb Marinated Chicken Breast", "servings": 1},
+        {"name": "Wild Rice", "servings": 3},
+        {"name": "Sweet Potato", "servings": 2}
+      ]
+    },
+    {
+      "name": "Uber Pre-workout",
+      "note": "Peach Pineapple Smoothie (made with protein powder, standing in for the usual protein smoothie) plus banana, cereal, and yogurt for easy-digesting low-fat carbs and protein before lifting.",
+      "items": [
+        {"name": "Peach Pineapple Smoothie", "servings": 1},
+        {"name": "Banana", "servings": 1},
+        {"name": "Fat-free Greek Yogurt", "servings": 1},
+        {"name": "Honey Nut Cheerios", "servings": 1}
+      ]
+    },
+    {
+      "name": "Uber Post-workout / Dinner",
+      "note": "Roasted chicken pizza for variety plus extra turkey, pasta, and broccoli for a protein- and carb-forward refuel.",
+      "items": [
+        {"name": "Pizza Roasted Chicken, Peppers, Basil Pistou", "servings": 1},
+        {"name": "Turkey Breast", "servings": 1.5},
+        {"name": "Garlic Roasted Broccoli", "servings": 2},
+        {"name": "Whole Grain Pasta", "servings": 1.5}
+      ]
+    }
+  ]
+}
