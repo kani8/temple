@@ -1,0 +1,45 @@
+{
+  "summary": "Pull A day. No 'Berry Cottage Cheese Protein Smoothie' at Wellness today, so pre-workout uses the Peach Pineapple Smoothie (the one Wellness drink actually made with protein powder) instead of Evolve. The cafeteria has no composed chicken/fish entrees today, so lunch is built around Herb Marinated Chicken Breast from the salad bar with rice and sweet potato, and dinner centers on the Smoked Chicken Pasta Alfredo with extra turkey for protein.",
+  "meals": [
+    {
+      "name": "Uber Breakfast",
+      "note": "Turkey and eggs for lean protein, oats and multigrain bread for carbs, raspberries for fiber.",
+      "items": [
+        {"name": "Turkey Breast", "servings": 1},
+        {"name": "Hard Boiled Cage Free Egg", "servings": 2},
+        {"name": "MWGCI Rolled Oats", "servings": 1.5},
+        {"name": "Panorama Multi-grain Sesame Seed Bread", "servings": 1},
+        {"name": "Raspberries", "servings": 1}
+      ]
+    },
+    {
+      "name": "Uber HQ Lunch",
+      "note": "No composed entree today, so a built plate: extra portions of herb marinated chicken breast with wild rice, sweet potato, and kale for fiber.",
+      "items": [
+        {"name": "Herb Marinated Chicken Breast", "servings": 3},
+        {"name": "Wild Rice", "servings": 6},
+        {"name": "Sweet Potato", "servings": 2},
+        {"name": "Kale", "servings": 1.5}
+      ]
+    },
+    {
+      "name": "Uber Pre-workout",
+      "note": "Peach Pineapple Smoothie (made with protein powder, standing in for the usual protein smoothie) plus banana, cereal, and yogurt for easy-digesting low-fat carbs and protein before lifting.",
+      "items": [
+        {"name": "Peach Pineapple Smoothie", "servings": 1},
+        {"name": "Banana", "servings": 1},
+        {"name": "Honey Nut Cheerios", "servings": 1},
+        {"name": "Fat-free Greek Yogurt", "servings": 1}
+      ]
+    },
+    {
+      "name": "Uber Post-workout / Dinner",
+      "note": "Smoked chicken pasta alfredo as the main, extra turkey and broccoli for protein and fiber after pulling.",
+      "items": [
+        {"name": "Smoked Chicken Pasta Alla Fredo, Watercress", "servings": 1},
+        {"name": "Turkey Breast", "servings": 1.5},
+        {"name": "Garlic Roasted Broccoli", "servings": 2}
+      ]
+    }
+  ]
+}
